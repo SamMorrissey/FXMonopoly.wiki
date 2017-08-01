@@ -5,13 +5,13 @@ Each of these documents has been created externally, thus a pdf file for each is
 
 ## Test Plan
 
-Details the methodology and coverage behind the testing utilised in creating the application.
+Details the methodology and coverage behind the testing utilised in creating the application. <br>
 [Test Plan Link](https://drive.google.com/open?id=0BxFHKbc-IrXvTjRfUFZWR3pxdHc)
 
 
 ## Test Strategy
 
-Details the organisation of testing, the tools utilised and priority handling of issues discovered via testing.
+Details the organisation of testing, the tools utilised and priority handling of issues discovered via testing. <br>
 [Test Strategy Link](https://drive.google.com/open?id=0BxFHKbc-IrXvVUZiTVgyTVFaTWM)
 
 
