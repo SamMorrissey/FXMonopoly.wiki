@@ -9,6 +9,10 @@ This page covers the intended learning outcomes of this project for the author. 
 4. Create a system that is easily understood, maintainable, extendible and modular, such that without understanding the entire system, another programmer should be able to make changes without a cascading effect of errors in the system.
 
 
+## Learning Outcomes
 
+To preserve source formatting, a link is provided to access this document.
+
+[Learning Outcomes Document](https://drive.google.com/open?id=0BxFHKbc-IrXvZjVfaEVPaGlwV0k)
 
 
